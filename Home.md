@@ -2,6 +2,7 @@ Welcome to the Shadowsocks wiki!
 
 1.auto.sh是基于破瓦匠版本shadowsocksR自启动启动脚本.   
 2.haproxy.cfg是haproxy的配置文件，利用国内的vps进行中转！也通过了iptables进行中转！下载文件的速度很稳定，保持在500kb/s上下。还是比较满意的。文件中的yourip与yourport.还有username:userpassword。更改为实际生产环境中的值，就可以拿来用了。
+3.公司用来翻墙的梯子，用的是ss-panel原版，因为公司有许多人要用ios的系统翻。所以在服务器端，安装的是shadowsocks-py-mu完全兼容SS-Panel V3的Shadowsocks Python服务端.而我自己个人专用的则是用的shadowsocksR版，前端用的是魔改版的panel.速度吗，发现好像，南方这边开方度高，所以用原版的，如果没有被干扰，速度上要快过，加了混淆协议的shadowsockR.但是稳定就好。
 
 
 ## Ubuntu配置Shadowsocks和polipo实现终端代理
